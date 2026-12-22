@@ -1,40 +1,20 @@
 # Sean Widner
 
-### AI automation builder · Python developer · Technical problem solver
+I build websites and tools, figure out why things break, and write down what worked so someone else can repeat the fix. I'm interested in software testing, technical support, and operations roles where I can put that to work.
 
-I build practical, privacy-conscious tools that turn AI and automation ideas into usable software. My work focuses on local AI agents, Python workflows, offline-capable applications, and clear interfaces that make technical systems approachable.
-
-I'm currently open to remote opportunities in **AI operations, automation, technical support, customer success, SaaS support, and technology-focused operations**.
-
-## Featured work
-
-### [Local Agent](https://github.com/alphapoptart/local_agent)
-A privacy-first Python AI workbench with a local web interface, persistent SQLite memory, reusable skills, managed projects, visible tool activity, workspace confinement, and opt-in execution. It supports Ollama and includes a deterministic mock backend for evaluation without a model or API key.
+## Featured projects
 
 ### [SiteSmith](https://github.com/alphapoptart/sitesmith)
-An offline-capable mobile PWA that runs a real Python website and print-card generator in the browser through Pyodide. Designed to help small businesses create practical marketing materials from a phone.
+A phone-friendly tool for making simple websites and printable cards. It runs Python in the browser, and the app can work offline after setup.
+
+### [Local Agent](https://github.com/alphapoptart/local_agent)
+A Python workbench for running an assistant on your own computer. The interface shows which tools ran, and a built-in test mode lets you try it without a model or API key.
 
 ### [Sabrina's Glasshouse Letters](https://github.com/alphapoptart/sabrinas-glasshouse-letters)
-A responsive, deployed web experience built with JavaScript and a focus on polished presentation, accessibility, and real-world usability.
+A published JavaScript site with an interactive letter collection and a layout that adapts to phones and desktops.
 
-## What I work with
+## How I work
 
-`Python` · `JavaScript` · `HTML/CSS` · `SQLite` · `Ollama` · `Local AI` · `LLM tool calling` · `Automation` · `Pyodide` · `GitHub Actions` · `Docker` · `Windows` · `macOS` · `Linux`
+I like to reproduce the problem, test one change at a time, and leave clear notes on what fixed it. I work with Python, JavaScript, HTML/CSS, and SQLite across Windows, macOS, and Linux.
 
-## What I bring
-
-- Hands-on experience building and troubleshooting AI-powered workflows
-- A safety-first approach to local execution, credentials, and user data
-- Strong customer communication and technical problem-solving skills
-- The ability to explain complex systems clearly and turn prototypes into testable tools
-- Cross-platform experience with software setup, configuration, and support
-
-## Current focus
-
-I'm expanding this portfolio with useful AI automation and technical-support tools that solve recognizable problems, include strong documentation, and can be tested without special infrastructure.
-
-## Connect
-
-[LinkedIn](https://www.linkedin.com/in/sean-widner-95830b193) · [GitHub](https://github.com/alphapoptart)
-
-Based in Oxford, Florida · Open to remote U.S. opportunities
+[LinkedIn](https://www.linkedin.com/in/sean-widner-95830b193) · Central Florida · Open to remote U.S. roles
